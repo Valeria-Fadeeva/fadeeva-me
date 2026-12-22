@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Валерия Фадеева — Системный и AI-архитектор</title>
+  <meta name="description" content="Портфолио инженера: Linux, Rust, Flutter и локальные нейросети.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Valeria Fadeeva</span>
+      </a>
+      <nav class="nav-links" aria-label="Меню">
+        <a href="#stack">Стек</a>
+        <a href="#projects">Проекты</a>
+        <a href="#work">Услуги</a>
+        <a href="#contact">Связь</a>
+      </nav>
+      <div class="theme-switcher" role="group" aria-label="Тема оформления">
+        <button type="button" data-theme-val="light">Light</button>
+        <button type="button" data-theme-val="dark" class="active">Dark</button>
+        <button type="button" data-theme-val="auto">Auto</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="pulse"></span>
+          <span>Открыта к архитектурным задачам и консалтингу</span>
+        </div>
+        <h1>Валерия Фадеева</h1>
+        <p class="hero-tag">&lt;Systems &amp; AI Architect • Linux • Rust • LLM /&gt;</p>
+        <p class="hero-lead">
+          Проектирую отказоустойчивые шлюзы для нейросетей, закрытые контуры инференса, поиск по базам знаний и кастомные сборки Linux. Более двадцати лет опыта в системном инжиниринге.
+        </p>
+        <div class="hero-actions">
+          <a href="https://t.me/Melawy_tyan" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Написать в Telegram →
+          </a>
+          <a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Профиль GitHub →
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>📍 Екатеринбург, Россия</span>
+          <span>⚙ AMD ROCm / Linux</span>
+          <span>🔒 Локальные LLM-контуры</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-frame">
+          <img src="https://github.com/Valeria-Fadeeva.png" alt="Валерия Фадеева" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section container">
+      <div class="section-header">
+        <span class="section-num">01.</span>
+        <h2>Инженерный стек</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Разработка</h3>
+          <p class="card-subtitle">Серверная логика и интерфейсы</p>
+          <ul>
+            <li>Асинхронный Rust для сетевых сервисов и прокси.</li>
+            <li>Кроссплатформенные клиенты на Dart и Flutter.</li>
+            <li>Интеграция с библиотеками C/C++ через FFI и потоковые API.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Системы и ядро</h3>
+          <p class="card-subtitle">Операционные среды и сети</p>
+          <ul>
+            <li>Сборка и настройка ядра Linux, сопровождение пакетов Arch.</li>
+            <li>Изоляция служб systemd, виртуализация KVM и туннели WireGuard.</li>
+            <li>Автоматизация развёртывания и воспроизводимые сборки ОС.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>AI-инфраструктура</h3>
+          <p class="card-subtitle">Локальный инференс и память</p>
+          <ul>
+            <li>Оркестрация агентов и векторный поиск по документации.</li>
+            <li>Фильтрация утечек данных, контроль доступа и защита потоков.</li>
+            <li>Тонкая настройка llama.cpp и квантования под видеокарты AMD.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <span class="section-num">02.</span>
+        <h2>Ключевые проекты</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card featured-border">
+          <div class="card-tag accent">Операционная система</div>
+          <h3>Melawy Linux</h3>
+          <p class="card-desc">
+            Собственный дистрибутив на базе Arch Linux с оптимизированным ядром, управляемыми репозиториями и готовым окружением для работы с локальными нейросетями.
+          </p>
+          <ul>
+            <li><a href="https://melawy.ru" target="_blank" rel="noopener noreferrer">Сайт дистрибутива →</a></li>
+            <li><a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer">Исходный код на GitHub →</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Прокси и безопасность</div>
+          <h3>ai-gateway</h3>
+          <p class="card-desc">
+            Маршрутизатор для локальных и гибридных кластеров моделей с разделением уровней доверия, проверкой утечек, защитой от зацикливания и пробуждением GPU-узла по сети.
+          </p>
+          <ul>
+            <li>Стек: Rust, SQLite, открытая лицензия AGPL-3.0.</li>
+            <li><a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer">Репозиторий проекта →</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Агенты и память</div>
+          <h3>persona-chat-platform</h3>
+          <p class="card-desc">
+            Диалоговая платформа с долговременной векторной памятью, кривыми забывания, интеграцией с Telegram и многоуровневой защитой от спама.
+          </p>
+          <ul>
+            <li>Стек: Rust, Flutter, Qdrant, открытая лицензия AGPL-3.0.</li>
+            <li><a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer">Репозиторий проекта →</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Поиск и оцифровка</div>
+          <h3>Индексатор и сканер</h3>
+          <p class="card-desc">
+            Набор утилит для автоматической индексации системной документации Linux через хуки пакетного менеджера и потоковой оцифровки документов с распознаванием границ страниц.
+          </p>
+          <ul>
+            <li>Стек: Rust, OpenCV, SANE, эмбеддинги BGE.</li>
+            <li><a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer">Все проекты на GitHub →</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section container">
+      <div class="section-header">
+        <span class="section-num">03.</span>
+        <h2>Форматы сотрудничества</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-tag">Разработка</div>
+          <h3>Системы под ключ</h3>
+          <p class="card-desc">
+            Проектирование и запуск закрытых AI-контуров, корпоративных шлюзов, систем поиска по базе знаний и сервисов на Rust с поэтапной сдачей результата.
+          </p>
+        </article>
+
+        <article class="card featured-border">
+          <div class="card-tag accent">Консалтинг</div>
+          <h3>Архитектурный аудит</h3>
+          <p class="card-desc">
+            Помощь в выборе железа и моделей, оптимизация скорости инференса, настройка безопасности и сопровождение команд от 5 000 ₽ в час.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="cta-box">
+        <span class="section-num">04.</span>
+        <h2>Обсудить задачу</h2>
+        <p class="cta-text">
+          Если вам нужна консультация по архитектуре локальных нейросетей, разработка на Rust или настройка Linux-инфраструктуры — напишите в Telegram с кратким описанием задачи.
+        </p>
+        <a href="https://t.me/Melawy_tyan" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large">
+          Написать в Telegram →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Валерия Фадеева</strong>
+        <p class="footer-sub">Системный и AI-архитектор • Linux, Rust, LLM</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Valeria-Fadeeva" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://melawy.ru" target="_blank" rel="noopener noreferrer">Melawy Linux</a>
+        <a href="https://t.me/Melawy_tyan" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2025–2027 Валерия Фадеева. Все права защищены.</span>
+      <span>Работает на инфраструктуре Melawy Linux.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
